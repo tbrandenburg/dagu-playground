@@ -1,7 +1,7 @@
 name: dagu-playground
 
 x-dagu: &dagu
-  image: ghcr.io/dagucloud/dagu:2.22.2@sha256:35897f82f61375365a27914b63af08a7dfcf56320c7bc9df813a0bd966b953f1
+  image: ghcr.io/dagucloud/dagu:2.28.1@sha256:34f3ea4da72492681a646d941e0f0b055a980665ba37f0b52282fc480e736d2d
   restart: unless-stopped
 
 services:
